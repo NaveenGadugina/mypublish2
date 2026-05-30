@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Login Page</title>
+    <link rel="icon"  href="aml.jpg"/>
+	<link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="mystyle.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="home.html"><h1 style="color:white">Home</h1></a>
+	<div class="login-container">
+		<h1>Login</h1>
+		<form>
+			<label for="username">Username:</label>
+			<input type="text" id="username" name="username" required>
+			<label for="password">Password:</label>
+			<input type="password" id="password" name="password" required>
+			<button type="submit">Login</button>
+		</form>
+		<p id="error-message"></p>
+	</div>
+
+	<script>
+		// Add event listener to form submission
+		document.querySelector('form').addEventListener('submit', (e) => {
+			e.preventDefault();
+			const username = document.querySelector('#username').value;
+			const password = document.querySelector('#password').value;
+
+			// TO DO: Add authentication logic here
+			// For demonstration purposes, we'll just check if the username and password are not empty
+			if (username && password) {
+				document.querySelector('#error-message').innerHTML = '';
+				alert('Login successful!');
+			} else {
+				document.querySelector('#error-message').innerHTML = 'Invalid username or password';
+			}
+		});
+	</script>
+    <div>
+        <img src="Amity-University.jpg" alt="name" class="a3">
+    </div>
+</body>
+</html>

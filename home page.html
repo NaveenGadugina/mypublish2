@@ -1,0 +1,99 @@
+<html>
+    <head>
+        <title>Amity University</title>
+        <link rel="icon"  href="aml.jpg"/>
+        <style>
+           .a1{
+              
+                font-size:35px;
+                
+                color:rgb(249, 245, 245);
+                background-color: rgb(36, 10, 240);
+                padding: auto;
+                position: center;
+            }
+           .slideshow-container {
+                max-width: 100%;
+                position: relative;
+                margin: auto;
+                text-align: center;
+            }
+           .mySlides {
+                display: none;
+                width: 100vw;
+                height: 100vh;
+                object-fit: cover;
+            }
+           .mySlides img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+            body {
+                background-image: url('1200 x 628px.jpg');
+                background-repeat: no-repeat;
+                background-size: 100% 100%;
+            }
+            table, th, td{
+                border:rgb(243, 247, 6) 2px;
+            }
+        </style>
+    </head>
+    <body>
+
+        <div>
+           
+            <table>
+                <th>
+                    <img src="Amity University logo.png" height="150px " width="250px">
+                </th>
+                <th>
+                    <h1 class="a1">Admissions</h1>
+                </th>
+                <th>
+                    <h1 class="a1">Gallery</h1>
+                </th>
+                <th>
+                    <h1 class="a1">Programmes</h1>
+                </th>
+                <th>
+                    <h1 class="a1">Campus Tour</h1>
+                </th>
+                <th>
+                    <h1 class="a1">Contact us </h1>
+                </th>
+                <th>
+                    <h1 class="a1">Login</h1>
+                </th>
+            </table>
+        </div>
+        <div class="slideshow-container">
+            <div class="mySlides">
+                <img src="a1.jpg.jpg" alt="Slide 1">
+                <div class="text">Caption for Slide 1</div>
+            </div>
+            <div class="mySlides">
+                <img src="download-brochure_page-0002.jpg" alt="Slide 2">
+                <div class="text">Caption for Slide 2</div>
+            </div>
+            <!-- Add more slides similarly -->
+        </div>
+        
+        <script>
+            var slideIndex = 0;
+            showSlides();
+            
+            function showSlides() {
+                var i;
+                var slides = document.getElementsByClassName("mySlides");
+                for (i = 0; i < slides.length; i++) {
+                    slides[i].style.display = "none";
+                }
+                slideIndex++;
+                if (slideIndex > slides.length) {slideIndex = 1}
+                slides[slideIndex-1].style.display = "block";
+                setTimeout(showSlides, 2000); // Change image every 2 seconds
+            }
+        </script>
+    </body>
+</html>

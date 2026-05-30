@@ -1,0 +1,14 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE and Text Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Local Log Files
+*.log

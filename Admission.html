@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Styled Form</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    position:absolute;
+    top:100px;
+    left:500px;
+  }
+  h2 {
+    color: #007bff;
+  }
+  label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+  }
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  select,
+  textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+  }
+  input[type="submit"] {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+  }
+  input[type="submit"]:hover {
+    background-color: #0056b3;
+  }
+</style>
+</head>
+<body>
+
+<h2>Styled Form</h2>
+
+<form action="/submit-form" method="post">
+
+  <label for="username">Username:</label>
+  <input type="text" id="username" name="username" required>
+  
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email" required>
+  
+  <label for="password">Password:</label>
+  <input type="password" id="password" name="password" required>
+  
+  <label for="confirm-password">Confirm Password:</label>
+  <input type="password" id="confirm-password" name="confirm-password" required>
+  
+  <label for="birthdate">Date of Birth:</label>
+  <input type="date" id="birthdate" name="birthdate">
+  
+  <label for="gender">Gender:</label>
+  <input type="checkbox" id="male" name="gender" value="male">
+  <label for="male">Male</label>
+  <input type="checkbox" id="female" name="gender" value="female">
+  <label for="female">Female</label>
+  <input type="checkbox" id="other" name="gender" value="other">
+  <label for="other">Other</label>
+  
+  <label for="country">Country:</label>
+  <select id="country" name="country">
+    <option value="India">India</option>
+    <option value="canada">Canada</option>
+    <option value="uk">UK</option>
+    <option value="australia">Australia</option>
+  </select>
+  
+  <label for="message">Message:</label>
+  <textarea id="message" name="message" rows="4" cols="50"></textarea>
+  
+  <input type="submit" value="Submit">
+</form> 
+
+</body>
+</html>
